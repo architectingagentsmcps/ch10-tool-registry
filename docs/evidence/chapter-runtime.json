@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "chapter": 10,
+  "checks": [
+    "all four typed capabilities execute through actual native MCP",
+    "unknown/extra/invalid arguments and zero allowance denied before dispatch"
+  ],
+  "artifacts": {},
+  "recorded_at": "2026-10-22T12:44:47.618162+00:00",
+  "qualification": "Actual deterministic author-machine HTTP/MCP/PostgreSQL; not independent review or production qualification"
+}

@@ -1,0 +1,104 @@
+{
+  "number": 10,
+  "slug": "tool-registry",
+  "title": "Discover Is Not Authorize",
+  "goal": "Inspect typed capabilities, then admit and verify one real MCP call.",
+  "port": 8289,
+  "knowledge": {
+    "about": "Chapter 10: Discover Is Not Authorize. Inspect typed capabilities, then admit and verify one real MCP call. Partial original CCNA v1.1 draft; independent review and production qualification remain open.",
+    "concept": "Inspect typed capabilities, then admit and verify one real MCP call. Complete one task, change one input, explain one denied result.",
+    "architecture": "React -> typed registry API -> validated PostgreSQL descriptors -> allowlist and argument/budget admission -> separate course MCP -> result verification.",
+    "patterns": "Schema-driven discovery is not authority. Reject before dispatch. Metadata drift fails explicitly; the model cannot register tools or expand scope.",
+    "formulas": "dispatched_calls <= max_calls <= 1. IPv4 block size = 2^(32-prefix); /31 and /32 use their separate arithmetic contracts.",
+    "models": "Deterministic admission, calculation and source validation; no model call in this chapter lab. Azure remains opt-in for the separate comparison proposer, not an authorization or content-approval system.",
+    "code": "chapter_features.py contains the chapter contracts. capabilities.py supplies read-only implementations; resource_client.py and quiz_mcp.py show the native resource boundary. Each actual MCP server has its own module/container.",
+    "tools": "Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, native MCP SDK, React, TypeScript, Vite, Docker Compose, pytest and Playwright. No unused LangGraph, LangChain, Temporal, embeddings or vector service is claimed for these labs.",
+    "glossary": "Registry: inspectable capability metadata, not authority. Schema: a typed input contract. Admission: independent server permission and budget checks before dispatch. Oracle: the deterministic arithmetic/source check. ADR: Architecture Decision Record."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "question": "Does registry metadata grant authority?",
+      "options": [
+        "No, the server allowlist still authorizes",
+        "Yes",
+        "Only when cached",
+        "Only for JSON"
+      ],
+      "correct": 0,
+      "explanation": "No, the server allowlist still authorizes."
+    },
+    {
+      "id": "q2",
+      "question": "When are arguments validated?",
+      "options": [
+        "After the tool writes",
+        "Before dispatch",
+        "Only by React",
+        "Only after failure"
+      ],
+      "correct": 1,
+      "explanation": "Before dispatch."
+    },
+    {
+      "id": "q3",
+      "question": "What happens to an unknown tool?",
+      "options": [
+        "It is guessed",
+        "It becomes a new service",
+        "Denied without dispatch",
+        "It runs with defaults"
+      ],
+      "correct": 2,
+      "explanation": "Denied without dispatch."
+    },
+    {
+      "id": "q4",
+      "question": "What does a zero call allowance mean?",
+      "options": [
+        "One free call",
+        "Unlimited calls",
+        "Ignore the cap",
+        "No tool dispatch"
+      ],
+      "correct": 3,
+      "explanation": "No tool dispatch."
+    },
+    {
+      "id": "q5",
+      "question": "Does the progress tool measure mastery?",
+      "options": [
+        "Yes",
+        "No, only saved local experiments",
+        "Only for VLANs",
+        "Only after refresh"
+      ],
+      "correct": 1,
+      "explanation": "No, only saved local experiments."
+    },
+    {
+      "id": "q6",
+      "question": "How should corrupt registry metadata behave?",
+      "options": [
+        "Silently load defaults",
+        "Trust the title",
+        "Fail visibly instead of granting permissions",
+        "Skip the test"
+      ],
+      "correct": 2,
+      "explanation": "Fail visibly instead of granting permissions."
+    },
+    {
+      "id": "q7",
+      "question": "Is valid JSON sufficient for arithmetic?",
+      "options": [
+        "No, verify against the deterministic oracle",
+        "Yes",
+        "Only with MCP",
+        "Only from an LLM"
+      ],
+      "correct": 0,
+      "explanation": "No, verify against the deterministic oracle."
+    }
+  ]
+}
